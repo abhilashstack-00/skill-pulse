@@ -1,6 +1,6 @@
 # SkillPulse
 
-Labour-market intelligence and skill demand–supply forecasting prototype for SIH problem
+Labour-market intelligence and skill demand and supply forecasting prototype for SIH problem
 statement 26246 (Ministry of Skill Development and Entrepreneurship).
 
 **All data in this repository is synthetic pilot data.** No government or commercial
@@ -95,12 +95,12 @@ To accept a title or place name that was rejected, add it to
 1. Create a project. Copy `.env.example` to `.env.local` and fill it in. For the database
    connection either set `DATABASE_CA_CERT` (certificate from the Supabase dashboard) or,
    for a quick demo only, `DATABASE_SSL=no-verify`.
-2. `pnpm db:setup` — all migrations in one transaction, and the pilot seed if the database is
+2. `pnpm db:setup` runs all migrations in one transaction, plus the pilot seed if the database is
    empty. It never removes loaded data; `pnpm db:setup --reset` replaces everything with the seed.
    Set the Supabase variables **before** `pnpm build`: the two `NEXT_PUBLIC_` ones are compiled in.
 3. `pnpm pipeline`
-4. `DEMO_USER_PASSWORD='…' pnpm demo:users` — one approved user per role.
-5. `DEMO_USER_PASSWORD='…' pnpm verify:supabase` — signs in as each user and checks what
+4. `DEMO_USER_PASSWORD='…' pnpm demo:users` creates one approved user per role.
+5. `DEMO_USER_PASSWORD='…' pnpm verify:supabase` signs in as each user and checks what
    they can read and write.
 6. In Supabase → Authentication, turn off open sign-ups unless you want them. A user who
    signs up on their own sees nothing until an administrator approves them. There is no
