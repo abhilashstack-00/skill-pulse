@@ -1,5 +1,7 @@
 # SkillPulse
 
+[![Tests](https://github.com/abhilashstack-00/skill-pulse/actions/workflows/tests.yml/badge.svg)](https://github.com/abhilashstack-00/skill-pulse/actions/workflows/tests.yml)
+
 Labour-market intelligence and skill demand and supply forecasting prototype for SIH problem
 statement 26246 (Ministry of Skill Development and Entrepreneurship).
 
@@ -21,7 +23,7 @@ switch in the sidebar instead of a sign-in page.
 ```bash
 pnpm typecheck
 pnpm lint
-pnpm test                          # 277 tests; 8 more run when TEST_DATABASE_URL is set
+pnpm test                          # 294 tests; 8 more run when TEST_DATABASE_URL is set
 pnpm build && DEMO_MODE=on pnpm start
 ```
 
