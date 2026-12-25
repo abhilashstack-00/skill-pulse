@@ -8,6 +8,8 @@ statement 26246 (Ministry of Skill Development and Entrepreneurship).
 **All data in this repository is synthetic pilot data.** No government or commercial
 source is connected. The interface, the API and every export say so.
 
+![The overview page in demo mode: forecast demand, training supply, shortages and surpluses, marked as prototype synthetic data](docs/overview.webp)
+
 ## Run it
 
 Requires Node 22+ and pnpm.
